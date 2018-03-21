@@ -123,7 +123,7 @@ Spring Cloud 爱好者,现就任于鲜易供应链平台研发部.
 
 * 博客 [http://blog.paascloud.net](http://bolg.paascloud.net)
 * paascloud-admin: [http://admin.paascloud.net](http://admin.paascloud.net)
-* paascloud-mall: [http://mall.paascloud.ent](http://mall.paascloud.ent)
+* paascloud-mall: [http://mall.paascloud.ent](http://mall.paascloud.net)
 * paascloud-api: [http://api.paascloud.xin](http://api.paascloud.xin)
 * paascloud-document: [http://document.paascloud.net](http://document.paascloud.net)
 * github: [https://github.com/paascloud](https://github.com/paascloud)
